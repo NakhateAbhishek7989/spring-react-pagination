@@ -1,0 +1,198 @@
+/* Pagination Wrapper */
+.pagination-wrapper {
+  margin-top: 2rem;
+  padding: 1.5rem 0;
+}
+
+/* Pagination Container */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+/* Pagination Button Base */
+.pagination-btn {
+  min-width: 44px;
+  height: 44px;
+  border: 2px solid #e5e7eb;
+  background: white;
+  color: #374151;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.75rem;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: #f9fafb;
+  border-color: #3b82f6;
+  color: #3b82f6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.2);
+}
+
+.pagination-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Navigation Buttons */
+.pagination-nav {
+  padding: 0 1.25rem;
+  gap: 0.5rem;
+}
+
+.pagination-nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-text {
+  font-weight: 600;
+}
+
+/* Page Numbers */
+.pagination-numbers {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.pagination-number {
+  min-width: 44px;
+  padding: 0 0.75rem;
+}
+
+.pagination-number.active {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.pagination-number.active:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}
+
+/* Ellipsis */
+.pagination-ellipsis {
+  color: #9ca3af;
+  padding: 0 0.5rem;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  height: 44px;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+/* Pagination Info */
+.pagination-info {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+.pagination-info strong {
+  color: #374151;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .pagination-wrapper {
+    padding: 1rem 0;
+  }
+
+  .pagination-btn {
+    min-width: 40px;
+    height: 40px;
+    font-size: 0.875rem;
+  }
+
+  .pagination-nav {
+    padding: 0 1rem;
+  }
+
+  .pagination-nav svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .pagination-number {
+    min-width: 40px;
+  }
+
+  .pagination-ellipsis {
+    height: 40px;
+    font-size: 1.125rem;
+  }
+
+  .pagination-info {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .pagination-container {
+    gap: 0.25rem;
+  }
+
+  .pagination-btn {
+    min-width: 36px;
+    height: 36px;
+    font-size: 0.8125rem;
+  }
+
+  .pagination-nav {
+    padding: 0 0.75rem;
+  }
+
+  .nav-text {
+    display: none;
+  }
+
+  .pagination-numbers {
+    gap: 0.25rem;
+  }
+
+  .pagination-number {
+    min-width: 36px;
+    padding: 0 0.5rem;
+  }
+
+  .pagination-ellipsis {
+    padding: 0 0.25rem;
+    height: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pagination-btn {
+    min-width: 32px;
+    height: 32px;
+  }
+
+  .pagination-number {
+    min-width: 32px;
+  }
+
+  .pagination-ellipsis {
+    height: 32px;
+    font-size: 1rem;
+  }
+}

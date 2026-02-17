@@ -1,0 +1,19 @@
+2026-02-17 15:05:55,481 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-02-17 15:06:25,820 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.org:springboot-react-pagination:0.0.1-SNAPSHOT @ C:\Users\Nakhate Abhishek S\Videos\Spring Boot React Pagination\Backend\springboot-react-pagination\springboot-react-pagination\pom.xml.
+2026-02-17 15:06:28,042 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /springboot-react-pagination/src/main/java
+2026-02-17 15:06:28,047 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /springboot-react-pagination/src/main/resources
+2026-02-17 15:06:28,048 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /springboot-react-pagination/src/main/resources
+2026-02-17 15:06:28,050 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /springboot-react-pagination/src/test/java
+2026-02-17 15:06:28,052 [Worker-4: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /springboot-react-pagination/src/test/resources
+2026-02-17 15:06:28,582 [Worker-4: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 7 sec
+2026-02-17 15:06:29,012 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2026-02-17 15:06:29,848 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.org:springboot-react-pagination:0.0.1-SNAPSHOT @ C:\Users\Nakhate Abhishek S\Videos\Spring Boot React Pagination\Backend\springboot-react-pagination\springboot-react-pagination\pom.xml.
+2026-02-17 15:06:30,997 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /springboot-react-pagination/src/main/java
+2026-02-17 15:06:30,998 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /springboot-react-pagination/src/main/resources
+2026-02-17 15:06:30,999 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /springboot-react-pagination/src/main/resources
+2026-02-17 15:06:31,000 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /springboot-react-pagination/src/test/java
+2026-02-17 15:06:31,001 [Worker-3: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /springboot-react-pagination/src/test/resources
+2026-02-17 15:06:31,846 [Worker-3: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2026-02-17 15:06:34,011 [Worker-12: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-02-17 15:06:34,042 [Worker-12: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-02-17 15:06:34,054 [Worker-12: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Nakhate Abhishek S\Videos\Spring Boot React Pagination\Backend\springboot-react-pagination\springboot-react-pagination\src\test\resources
